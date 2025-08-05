@@ -7,6 +7,7 @@ commitizen==4.8.3
 decli==0.6.3
 distlib==0.4.0
 Django==5.2.4
+django-debug-toolbar==6.0.0
 filelock==3.18.0
 identify==2.6.12
 importlib_metadata==8.7.0
